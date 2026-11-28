@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "gold-client",
+  "version": "${version}",
+  "name": "Gold client",
+  "description": "Meteor Client addon: gold GUI theme and extra cheats (Deep Scan base finder, Amethyst ESP, Better Freecam, Better Freelook, Custom Sky, Block Outline, Hand Glow, Dig ESP, Better Name Protect).",
+  "authors": ["you"],
+  "icon": "assets/gold-client/icon.png",
+  "environment": "client",
+  "mixins": ["gold-client.mixins.json"],
+  "entrypoints": {
+    "meteor": ["com.gold.client.GoldClientAddon"]
+  },
+  "custom": {
+    "meteor-client:color": "255,200,40",
+    "modmenu": { "parent": { "id": "meteor-client" } }
+  },
+  "depends": {
+    "java": ">=${jdk_version}",
+    "minecraft": "${minecraft_version}",
+    "meteor-client": "*"
+  }
+}
